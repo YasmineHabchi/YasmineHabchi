@@ -1,4 +1,4 @@
-# Hi 👋, I'm Yasmine 
+# Hi, I'm Yasmine 
 
 ## 🚀 About Me
 - 💻 Computer Science Engineer
