@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 - 💻 Computer Science Engineer
-- 🤖 Strong interest in **Artificial Intelligence and Natural Language Processing (NLP)**
+- 🤖 Strong interest in **Artificial Intelligence and Quantum Computing**
 - 🔬 Passionate about turning research projects into **production-ready products**
 
 ## 🏅 Honors & Awards
